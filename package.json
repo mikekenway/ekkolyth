@@ -4,7 +4,7 @@
     "scripts": {
         "ekkolyth": "next dev --turbopack --port 3005",
         "build": "next build --turbopack",
-        "lint": "bunx --bun @biomejs/biome check .",
+        "lint": "bunx --bun @biomejs/biome check . && go run github.com/ekkolyth/ekko-os/packages/logging/go/cmd/lint-scopes .",
         "lint-fix": "bunx --bun @biomejs/biome check --write .",
         "format": "bunx --bun @biomejs/biome format .",
         "format-fix": "bunx --bun @biomejs/biome format --write .",
